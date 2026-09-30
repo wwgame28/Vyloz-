@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+  <meta name="theme-color" content="#050505" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>НЕ СМОТРИ НАЗАД</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main id="shell">
+    <div id="game"></div>
+
+    <section id="boot" class="panel visible" aria-live="polite">
+      <div class="eyebrow">MOBILE HORROR EXPERIMENT</div>
+      <h1>НЕ СМОТРИ<br>НАЗАД</h1>
+      <p>Наушники рекомендуются.<br>Игра использует наклон телефона и вибрацию.</p>
+      <button id="startBtn" class="primary">ВОЙТИ</button>
+      <small>Если датчики недоступны, игра автоматически включит управление жестами.</small>
+    </section>
+
+    <div id="hud" class="hud" aria-live="assertive">
+      <div id="command" class="command"></div>
+      <div id="subcommand" class="subcommand"></div>
+      <div id="progress" class="progress"><i></i></div>
+    </div>
+
+    <div id="holdFallback" class="hold-fallback" hidden>
+      <button id="holdBtn">УДЕРЖИВАЙ, ПОКА ТЕЛЕФОН ЛЕЖИТ ЭКРАНОМ ВНИЗ</button>
+    </div>
+
+    <div id="noise" aria-hidden="true"></div>
+    <div id="flash" aria-hidden="true"></div>
+  </main>
+
+  <noscript>Для игры нужен JavaScript.</noscript>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/phaser/3.90.0/phaser.min.js" crossorigin="anonymous"></script>
+  <script src="./game.js"></script>
+</body>
+</html>

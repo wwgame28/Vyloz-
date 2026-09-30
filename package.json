@@ -1,0 +1,13 @@
+{
+  "name": "dont-look-back-game",
+  "version": "0.1.0",
+  "main": "index.js",
+  "scripts": {
+    "serve": "python3 -m http.server 8080"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Mobile Phaser horror MVP — НЕ СМОТРИ НАЗАД",
+  "private": true
+}
